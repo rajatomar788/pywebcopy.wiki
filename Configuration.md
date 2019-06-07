@@ -1,6 +1,3 @@
-
-## 1.3 Configuration
-
 `pywebcopy` is highly configurable. You can setup the global object
 using the methods exposed by the `pywebcopy.config` object.
 
